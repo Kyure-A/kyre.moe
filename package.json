@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "@ox-content/napi": "^3.15.0",
-    "highlight.js": "^11.12.0",
+    "highlight.js": "^11.13.0",
     "katex": "^0.19.1",
     "@fontsource/ibm-plex-mono": "^5.3.2",
     "ogl": "^1.0.11",
