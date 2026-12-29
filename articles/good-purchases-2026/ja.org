@@ -1,5 +1,6 @@
 #+TITLE: 買ってよかったもの 2026
 #+DATE: 2026-12-29
+#+DESCRIPTION: 有形物と無形物があります
 #+DRAFT: false
 
 * はじめに
