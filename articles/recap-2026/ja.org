@@ -35,7 +35,7 @@
 
 あとは去年末から開発していた agent-skills-nix がだいぶ Stars を稼げたので、成果としてインターンの面接では発表できたと思う。前述した通りのオチだけど！
 
-大学生活を楽にするツール（[[https://github.com/Kyure-A/twins-cli][twins-cli]]、[[https://github.com/Kyure-A/manaba-cli][manaba-cli]]、respon-cli）を作ったが、ふつうに学びになんねえなと思いました。
+大学生活を楽にするツールを作ったが、ふつうに学びになんねえなと思いました。
 
 10 月ぐらいからほとんど開発してないんだよな。アイデアが浮かばなくなっちゃった。
 
